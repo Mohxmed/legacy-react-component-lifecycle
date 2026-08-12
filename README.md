@@ -520,16 +520,6 @@ After understanding Class Component Lifecycle, the next step is to understand ho
 * `useState`
 * `useEffect`
 * `useLayoutEffect`
-
----
-
-## Tech Stack
-
-* React
-* JavaScript
-* Vite
-* React Class Components
-
 ## Author
 
 **Mohamed Amr**
